@@ -1,0 +1,24 @@
+
+# Python and IDE artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+\
+# Virtual environments
+venv*/
+.env
+\
+# IDEs
+.idea/
+.vscode/
+\
+# Simulation outputs
+fig_out/
+\
+# Project specifics to exclude
+main_olmasi_gereken.py
+*.pdf
+\
+# OS artifacts
+.DS_Store
+Thumbs.db
